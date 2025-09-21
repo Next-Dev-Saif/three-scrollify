@@ -1,0 +1,35 @@
+{
+  "name": "three-scrollify",
+  "version": "1.0.0",
+  "description": "Declarative scroll-triggered animations for Three.js — like CSS for 3D.",
+  "main": "index.js",
+  "exports": "./index.js",
+  "types": "./index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "threejs",
+    "scroll",
+    "animation",
+    "webgl",
+    "animejs",
+    "declarative",
+    "3d",
+    "scroll-animation"
+  ],
+  "author": "Next-Dev-Saif <nextdevsaif@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Next-Dev-Saif/three-scrollify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Next-Dev-Saif/three-scrollify/issues"
+  },
+  "homepage": "https://github.com/Next-Dev-Saif/three-scrollify#readme",
+  "peerDependencies": {
+    "three": ">=0.128.0",
+    "animejs": ">=3.0.0"
+  }
+}
